@@ -1,0 +1,20 @@
+
+.main{
+width:100%;
+background-color:cyan;
+}
+.ram{
+height:30px;
+ width:70%; 
+
+}
+.shyam{
+height:30px; 
+ width:30%; 
+float: right;
+}
+.ram1{
+height:30px;
+width:100%
+float:center;
+}
